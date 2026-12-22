@@ -86,6 +86,6 @@ The analytical decisions are my own and are marked *My decision*, *My question* 
 
 ## Acknowledgements
 
-- **Project template and data:** [neuefische](https://github.com/neuefische/amle-project-diabetes)
+- **Project template and data:** [neuefische](https://github.com/neuefische/amle-project-diabetes), used with permission for this project.
 - **Dataset:** [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database), originally from the National Institute of Diabetes and Digestive and Kidney Diseases
 - **Original study:** Smith, J.W., Everhart, J.E., Dickson, W.C., Knowler, W.C., & Johannes, R.S. (1988). Using the ADAP learning algorithm to forecast the onset of diabetes mellitus. *Proceedings of the Symposium on Computer Applications and Medical Care*, 261–265.
