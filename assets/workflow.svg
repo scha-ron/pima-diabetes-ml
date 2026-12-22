@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect width="980" height="320" fill="#ffffff"/>
+
+  <!-- Test set held back from step 3 to step 8 -->
+  <path d="M600,50 V24 H962 V245 H944" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="780" y="17" text-anchor="middle" font-size="12" fill="#6b7280">test set (20%) held back until step 8</text>
+
+  <!-- Arrows between steps -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+    <path d="M220,95 H256"/>
+    <path d="M460,95 H496"/>
+    <path d="M700,95 H736"/>
+    <path d="M840,140 V170 H120 V196"/>
+    <path d="M220,245 H256"/>
+    <path d="M460,245 H496"/>
+    <path d="M700,245 H736"/>
+  </g>
+
+  <!-- Steps 1 to 4: prepare -->
+  <g fill="#eaf2fd" stroke="#257de0" stroke-width="2">
+    <rect x="20" y="50" width="200" height="90" rx="8"/>
+    <rect x="260" y="50" width="200" height="90" rx="8"/>
+    <rect x="500" y="50" width="200" height="90" rx="8"/>
+    <rect x="740" y="50" width="200" height="90" rx="8"/>
+  </g>
+  <!-- Steps 5 to 7: model -->
+  <g fill="#fef0e9" stroke="#f47230" stroke-width="2">
+    <rect x="20" y="200" width="200" height="90" rx="8"/>
+    <rect x="260" y="200" width="200" height="90" rx="8"/>
+    <rect x="500" y="200" width="200" height="90" rx="8"/>
+  </g>
+  <!-- Step 8: evaluate -->
+  <rect x="740" y="200" width="200" height="90" rx="8" fill="#fdeaea" stroke="#ec4647" stroke-width="2"/>
+
+  <g text-anchor="middle" fill="#1f2937">
+    <g font-size="14" font-weight="600">
+      <text x="120" y="80">1. Goal and metric</text>
+      <text x="360" y="80">2. Load the data</text>
+      <text x="600" y="80">3. Train-test split</text>
+      <text x="840" y="80">4. Explore and clean</text>
+      <text x="120" y="230">5. Baselines</text>
+      <text x="360" y="230">6. Logistic regression</text>
+      <text x="600" y="230">7. Class imbalance</text>
+      <text x="840" y="230">8. Test set evaluation</text>
+    </g>
+    <g font-size="12" fill="#374151">
+      <text x="120" y="104">F2 score: a missed case</text>
+      <text x="120" y="121">is the worst mistake</text>
+      <text x="360" y="104">768 patients,</text>
+      <text x="360" y="121">8 measurements</text>
+      <text x="600" y="104">80 / 20, stratified</text>
+      <text x="600" y="121">by Outcome</text>
+      <text x="840" y="104">zeros → training median,</text>
+      <text x="840" y="121">hypothesis tests H1–H3</text>
+      <text x="120" y="254">random guessing,</text>
+      <text x="120" y="271">glucose cut-off</text>
+      <text x="360" y="254">scaled pipeline,</text>
+      <text x="360" y="271">all 8 columns</text>
+      <text x="600" y="254">balanced, lower threshold,</text>
+      <text x="600" y="271">and both combined</text>
+      <text x="840" y="254">6 models scored with F2;</text>
+      <text x="840" y="271">best: lower threshold</text>
+    </g>
+  </g>
+</svg>

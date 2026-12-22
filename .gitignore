@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.python-version
+
+# uv / virtual env
+.venv/
+.uv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+original/
+diabetes_project copy.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OTHER
+assets/diagrams
+HYPOTHESIS_TESTING_REVISION.md
+WORK_SUMMARY.md
