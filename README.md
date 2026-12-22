@@ -56,7 +56,6 @@ Only the two models with a tuned threshold beat the glucose cut-off baseline. Co
 | [diabetes_project.ipynb](diabetes_project.ipynb)                                   | The full project notebook                                             |
 | [data/](data/)                                                                     | `diabetes.csv`: one row per patient, with `Outcome` as the target |
 | [assets/](assets/)                                                                 | The workflow diagram                                                  |
-| [paper_on_diabetes_mellitus_data_set.pdf](paper_on_diabetes_mellitus_data_set.pdf) | Background paper on the dataset                                       |
 | [pyproject.toml](pyproject.toml), [uv.lock](uv.lock)                                | Dependencies                                                          |
 
 ## How to run
@@ -87,5 +86,5 @@ The analytical decisions are my own and are marked *My decision*, *My question* 
 ## Acknowledgements
 
 - **Project template and data:** [neuefische](https://github.com/neuefische/amle-project-diabetes), used with permission for this project.
-- **Dataset:** [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database), originally from the National Institute of Diabetes and Digestive and Kidney Diseases
+- **Dataset:** Pima Indians Diabetes Database (Kaggle), originally from the National Institute of Diabetes and Digestive and Kidney Diseases
 - **Original study:** Smith, J.W., Everhart, J.E., Dickson, W.C., Knowler, W.C., & Johannes, R.S. (1988). Using the ADAP learning algorithm to forecast the onset of diabetes mellitus. *Proceedings of the Symposium on Computer Applications and Medical Care*, 261–265.
